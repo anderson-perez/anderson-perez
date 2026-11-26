@@ -1,16 +1,22 @@
-## Hi there 👋
+# Anderson Luiz Fernandes Perez
 
-<!--
-**anderson-perez/anderson-perez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professor do Departamento de Computação da UFSC, Campus Araranguá, com atuação em ensino, pesquisa e desenvolvimento de sistemas computacionais.
 
-Here are some ideas to get you started:
+### Áreas de interesse
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Aprendizado de Máquina
+- Robótica Móvel
+- Sistemas Embarcados
+
+### Pesquisa
+
+Desenvolvimento de projetos relacionados à robótica móvel, sistemas embarcados e inteligência artificial.
+
+**Laboratório de Automação e Robótica Móvel (LARM)**
+
+https://larm.ufsc.br
+
+### Contato
+
+- [GitHub](https://github.com/anderson-perez)
+- [LARM](https://larm.ufsc.br)
